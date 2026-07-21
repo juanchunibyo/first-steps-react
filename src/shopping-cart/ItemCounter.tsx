@@ -8,6 +8,9 @@ interface Props {
 
 
 
+import './ItemCounter.css';
+
+
 export const ItemCounter = ({ name, quantity}: Props) => {
 
 const  [count, setCount] = useState(10);
@@ -20,38 +23,39 @@ const handleAdd = () => {
     setCount(count + 1);
 }
 const handleSubtract = () => {
+    if (count === 1) return;
     setCount(count - 1);
-}
+};
 
   return (
     <section 
+
+    className="item-row"
     
-    style={{ display: "flex", 
-        gap: 10, 
-        alignItems: "center", 
-        marginTop: 10 
-    }}
+    // style={{ display: "flex", 
+    //     gap: 10, 
+    //     alignItems: "center", 
+    //     marginTop: 10 
+    // }}
     
     > 
 
     <span
-    style={{ width: 150}}>
+    className="item-text"
+    
+    style={{ 
+        color: count === 1 ? "red" : "black"
+
+
+    }}>
         {name}
     </span>
         
         <button 
-
-
-        onClick = {() =>
-            console.log(`click en ${name}`)
-
-
-
-        }
-        
+onClick={handleAdd}
         >+1</button>
     <span>{count}</span>
-    <button>-1</button>
+    <button onClick={handleSubtract}>-1</button>
 
     </section>
   );
