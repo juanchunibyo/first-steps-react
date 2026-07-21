@@ -1,34 +1,33 @@
-# React + TypeScript + Vite
+# ⚛️ Primeros Pasos en React con TypeScript
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+¡Proyecto completado! En esta sección puse en práctica los fundamentos clave de React utilizando TypeScript para un desarrollo tipado, más seguro y mantenible.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Conceptos Aprendidos
 
-## React Compiler
+### 1. Inicialización y Estructura
+* **Creación de Proyecto**: Configuración del primer proyecto en React con soporte para TypeScript.
+* **Estructura de Directorios**: Organización de carpetas (`src`, `public`, etc.) y archivos base (`.tsx`, `.ts`) para mantener un código limpio y estructurado.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+### 2. Componentes en React
+* **Componentes Tipados**: Creación y composición de componentes funcionales reutilizables usando TypeScript.
+* **Manejo de JSX/TSX**: Impresión de variables y expresiones de código tipado dentro del renderizado.
 
-Note: This will impact Vite dev & build performances.
+### 3. Estilos y Presentación
+* **Estilos CSS**: Inclusión y organización de archivos CSS para dar estilo a los componentes.
 
-## Expanding the Oxlint configuration
+### 4. Flujo de Datos y Eventos
+* **Props y Interfaces/Types**: Definición explícita del tipo de datos que reciben los componentes a través de `Props`.
+* **Renderizado de Listas**: Mostrar listados de elementos iterando datos tipados mediante `.map()`.
+* **Manejo de Eventos**: Captura y respuesta a interacciones del usuario (clics, cambios, etc.) utilizando eventos tipados en React.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+### 5. Estado del Componente
+* **Hook `useState` con TypeScript**: Implementación de estado local e inferencia/definición de tipos para reflejar cambios dinámicos en la interfaz (ej. contador `ItemCounter`).
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+---
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## 🛠️ Tecnologías Utilizadas
+
+* **React**: Librería principal para la creación de interfaces.
+* **TypeScript**: Tipado estático para mayor seguridad en componentes, props y eventos.
